@@ -1,0 +1,1 @@
+1. Photos upload from iPhone excludes EXIF data due to security feature of iOS.
